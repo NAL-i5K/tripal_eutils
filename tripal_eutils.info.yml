@@ -1,9 +1,9 @@
 name: 'Tripal EUtils'
-type: module
+type: 'module'
 description: 'Provides linker field alternatives and tripal importers for adding NCBI records to your site'
-package: Tripal Extensions
-core_version_requirement: ^10 || ^11
+package: 'Tripal Extensions'
+core_version_requirement: '^11.4 || ^12'
 dependencies:
-  - tripal:tripal
-  - tripal_biodb:tripal_biodb
-  - tripal_chado:tripal_chado
+  - 'tripal:tripal'
+  - 'tripal_biodb:tripal_biodb'
+  - 'tripal_chado:tripal_chado'

@@ -449,7 +449,7 @@ abstract class EUtilsRepository {
    * @param TripalJob|NULL $job
    *   Tripal Job object.
    */
-  public function setJob(Drupal\tripal\Services\TripalJob $job = NULL) {
+  public function setJob(?Drupal\tripal\Services\TripalJob $job = NULL) {
     $this->job = $job;
   }
 
@@ -515,12 +515,12 @@ abstract class EUtilsRepository {
    *
    * @param string $taxid
    *   The NCBI Taxonomy ID value
-   * @param string $ncbi_api_key
+   * @param string|null $ncbi_api_key
    *   The optional NCBI API key
    * @return object
    *   The organism object from a DB query.
    */
-  protected function importOrganism(string $taxid, string $ncbi_api_key = NULL) {
+  protected function importOrganism(string $taxid, ?string $ncbi_api_key = NULL) {
     $importer_manager = \Drupal::service('tripal.importer');
     $taxonomy_importer = $importer_manager->createInstance('chado_taxonomy_loader');
     $run_args = [

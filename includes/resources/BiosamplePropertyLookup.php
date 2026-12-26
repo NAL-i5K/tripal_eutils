@@ -10,14 +10,14 @@ class BiosamplePropertyLookup {
   /**
    * Looks up all attributes.
    *
-   * @param string $url
+   * @param string|null $url
    *   Optional URL string to lookup.
    *
    * @return array
    *   Array of terms keyed by harmonized (machine name)
    *   with human readable label and definition.
    */
-  public function lookupAll(string $url = NULL) {
+  public function lookupAll(?string $url = NULL) {
     $request = new EUtilsRequest();
 
     if (is_null($url)) {
