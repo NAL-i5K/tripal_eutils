@@ -1,0 +1,3 @@
+services:
+  tripal_eutils.hooks:
+    class: 'Drupal\tripal_eutils\Hook\TripalEutilsHooks'
