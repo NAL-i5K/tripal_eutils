@@ -1,6 +1,6 @@
 <?php
 
-namespace Drupal\tripal_chado\Hook;
+namespace Drupal\tripal_eutils\Hook;
 
 use Drupal\Core\Hook\Attribute\Hook;
 use Drupal\Core\Routing\RouteMatchInterface;
@@ -27,6 +27,8 @@ class TripalEutilsHooks {
     }
     return NULL;
   }
+
+}
 
 /**
  * Implements hook_schema()
@@ -79,6 +81,4 @@ function schema() {
   // leave the definition here for possible future use.
   $schema = [];
   return $schema;
-  }
-
 }
